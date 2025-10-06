@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>《禁洲条约》 - 关于洪洪禁止游玩《三角洲行动》的正式条约</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            padding: 30px 0;
+            border-bottom: 3px double #2c3e50;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+        
+        .subtitle {
+            color: #7f8c8d;
+            font-size: 1.2rem;
+        }
+        
+        .treaty-container {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            padding: 30px;
+            margin-bottom: 30px;
+        }
+        
+        h2 {
+            color: #2980b9;
+            border-left: 4px solid #2980b9;
+            padding-left: 12px;
+            margin: 25px 0 15px;
+        }
+        
+        h3 {
+            color: #16a085;
+            margin: 20px 0 10px;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        
+        .clause {
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px dashed #ecf0f1;
+        }
+        
+        .signature-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        
+        .signature-table th {
+            background-color: #3498db;
+            color: white;
+            padding: 12px;
+            text-align: left;
+        }
+        
+        .signature-table td {
+            padding: 12px;
+            border-bottom: 1px solid #ecf0f1;
+        }
+        
+        .signature-table tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        
+        .declaration {
+            background-color: #f9f9f9;
+            border-left: 4px solid #e74c3c;
+            padding: 15px;
+            margin: 20px 0;
+            font-style: italic;
+        }
+        
+        footer {
+            text-align: center;
+            color: #7f8c8d;
+            padding: 20px;
+            font-size: 0.9rem;
+        }
+        
+        .print-btn {
+            display: block;
+            width: 200px;
+            margin: 20px auto;
+            padding: 12px;
+            background: #3498db;
+            color: white;
+            text-align: center;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+        
+        .print-btn:hover {
+            background: #2980b9;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .pledge-btn {
+            display: block;
+            width: 200px;
+            margin: 20px auto;
+            padding: 12px;
+            background: #e74c3c;
+            color: white;
+            text-align: center;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s;
+            border: none;
+            font-size: 1.1rem;
+        }
+        
+        .pledge-btn:hover {
+            background: #c0392b;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .pledge-message {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: rgba(231, 76, 60, 0.9);
+            color: white;
+            padding: 20px 40px;
+            border-radius: 8px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-align: center;
+            z-index: 1000;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.5s;
+        }
+        
+        .pledge-message.show {
+            opacity: 1;
+        }
+        
+        @media print {
+            .print-btn, .pledge-btn, .pledge-message {
+                display: none;
+            }
+            
+            body {
+                padding: 0;
+                background: white;
+            }
+            
+            .treaty-container {
+                box-shadow: none;
+                padding: 0;
+            }
+        }
+        
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+            
+            h1 {
+                font-size: 1.8rem;
+            }
+            
+            .signature-table {
+                font-size: 0.85rem;
+            }
+            
+            .pledge-message {
+                width: 90%;
+                font-size: 1.2rem;
+                padding: 15px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="pledge-message" id="pledgeMessage">我在打洲我是DOG!🐶</div>
+    
+    <header>
+        <h1>《禁洲条约》</h1>
+        <p class="subtitle">关于洪洪禁止游玩《三角洲行动》游戏的共同条约</p>
+    </header>
+    
+    <div class="treaty-container">
+        <div class="clause">
+            <h2>序言</h2>
+            <p>鉴于《三角洲行动》作为一款高度沉浸、耗时且可能影响身心健康的电子游戏，其过度游玩已对各方的学习、工作效率、身心健康及正常社交生活构成显著威胁；</p>
+            <p>为促进各方的全面协调发展，保障宝贵时间资源得到高效利用，维护共同生活与工作环境的和谐稳定；</p>
+            <p>经各方平等协商，在自愿、自觉的基础上，达成以下条约条款：</p>
+        </div>
+        
+        <div class="clause">
+            <h2>第一条 总则</h2>
+            <p>1.1 本条约一经签署，即对全体方产生法律和道德上的双重约束力。</p>
+            <p>1.2 无论何时何地，在此条约内把戒洲人洪金锐简称为“洪洪”，把协议制作方简称为“管理员”</p>
+            <p>1.3 条约的核心宗旨是：<strong>全面禁止、彻底杜绝</strong>任何方在任何时间、以任何形式游玩《三角洲行动》游戏（包括但不限于正式服、测试服、单机模式等所有游戏版本）。</p>
+        </div>
+        
+        <div class="clause">
+            <h2>第二条 禁止行为界定</h2>
+            <p>缔约方严禁进行以下与《三角洲行动》相关的行为：</p>
+            <p>2.1 <strong>直接游玩：</strong>启动、登录、运行《三角洲行动》游戏客户端（包括客户端：Windows，MacOS,Linux等PC端,Android,iOS,iPadOS,HarmanyOS NEXT,HarmanyOS等移动端）。</p>
+            <p>2.2 <strong>间接参与：</strong>观看《三角洲行动》的游戏直播、攻略视频、相关短视频/长视频，或在相关论坛、社群中进行与游戏性相关的深度讨论（如果不小心刷到需在5秒内刷走！）。</p>
+            <p>2.3 <strong>宣传鼓动：</strong>以任何形式引诱、鼓励、教唆其他缔约方或第三方违反本条约。</p>
+            <p>2.4 <strong>变相游玩：</strong>使用其他账户、在其他设备上或通过任何技术手段规避本条约的监管。</p>
+        </div>
+        
+        <div class="clause">
+            <h2>第三条 执行与监督机制</h2>
+            <p>3.1 <strong>自查机制：</strong>各方有义务进行自我监督，培养高度自律精神。</p>
+            <p>3.2 <strong>互助监督机制：</strong>各方享有平等的监督权与举报权。发现任何缔约方有违反条约之嫌疑，可进行友好提醒；若情况属实，可启动问责程序。</p>
+            
+        </div>
+        
+        <div class="clause">
+            <h2>第四条 违约责任</h2>
+            <p>任何缔约方一旦被证实违反本条约，将根据情节严重程度，承担以下一项或多项责任：</p>
+            <p>4.1 <strong>初级处罚：</strong>口头检讨，并在缔约方群体内进行批评。</p>
+            <p>4.2 <strong>中级处罚：</strong>书面检讨，并在缔约方群体内进行批评</p>
+            <p>4.3 <strong>高级处罚：</strong>缴纳一定数额的税，用于造福大家以及请客吃饭。具体金额由缔约方共同议定。</p>
+            <p>4.4 <strong>连带责任：</strong>若违反行为涉及鼓动他人，鼓动者与参与者均需接受相应处罚。</p>
+        </div>
+        
+        <div class="clause">
+            <h2>第五条 例外条款</h2>
+            <p>5.1 本条约不适用于以学术研究、软件开发测试等非娱乐为目的，且经<strong>全体缔约方事先书面批准</strong>的特定情况。</p>
+            <p>5.2 本条约所有权与解释权归现实人物“沈宇钦”（GitHub账号:syqdsg）“屠泽熠”</p>
+            <p>5.3 本条约会随时修改，修改时不履行通知责任，但哄哄仍然可通过网站：https://syqdsg.github.io/banzhou<p>
+        </div>
+        
+        <div class="clause">
+            <h2>第六条 条约的修订与废止</h2>
+            <p>6.1 条约废除至少需要“沈宇钦”和“屠泽熠”两位管理员审核通过以后方可废除</p>
+            <p>6.2 条约的废止，须经管理员签署书面文件后方可生效。</p>
+        </div>
+        
+        <div class="clause">
+            <h2>第七条 生效与保存</h2>
+            <p>7.1 本条约自洪洪通过按下网站按钮或盖章或聊天群内/私聊发布“同意《禁洲条约》”起正式生效。</p>
+            <p>7.2 由各缔约方分别保存一份，具有同等法律效力。</p>
+        </div>
+        
+        <h2>缔约方签署栏</h2>
+        <table class="signature-table">
+            <tr>
+                <th>缔约方姓名</th>
+                <th>签名</th>
+                <th>日期</th>
+                <th>备注</th>
+            </tr>
+            <tr>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            <tr>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            <tr>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+        </table>
+        
+        <div class="declaration">
+            <p><strong>郑重声明：</strong>本条约旨在通过趣味性的形式提升自律意识，其执行依赖于缔约方的诚信与自觉。祝各位成功戒断三角洲行动，拥抱更加充实、健康的生活！</p>
+           
+        </div>
+        
+        <button class="pledge-btn" id="pledgeBtn">同意条约</button>
+        <div class="print-btn" onclick="window.print()">打印本条约</div>
+    </div>
+    
+    <footer>
+        <p>《禁洲条约》生成于 2025年 | 自律生活，从洪做起</p>
+    </footer>
+    
+    <script>
+        document.getElementById('pledgeBtn').addEventListener('click', function() {
+            const message = document.getElementById('pledgeMessage');
+            message.classList.add('show');
+            
+            setTimeout(() => {
+                message.classList.remove('show');
+            }, 3000);
+        });
+    </script>
+</body>
+</html>
